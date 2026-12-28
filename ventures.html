@@ -49,16 +49,21 @@
     footer{background:#031521;color:#c9d7dc;text-align:center;padding:25px 15px;font-size:13px}
     @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:630px){.grid{grid-template-columns:1fr}.hero{padding:55px 0}.venture{padding:23px}.nav-links{gap:13px}}
-  </style>
+  
+:root{--navy:#343577;--teal:#45b8ba;--ivory:#f9f7f4;--gold:#9576cf;--ink:#28294e;--muted:#57586d}
+.topbar{background:white;color:var(--ink);padding:8px 0;border-bottom:1px solid #e5e2ef}
+.brand-logo{width:94px;height:94px;object-fit:contain;display:block;border-radius:8px}
+.nav{gap:16px}.nav-links{align-items:center;font-weight:600;gap:20px}.nav-links a:hover,.nav-links a[aria-current="page"]{color:#514399}.nav-links .shop-nav{border:1px solid var(--navy);padding:10px 14px;border-radius:8px;color:var(--navy)}
+.nav-links .shop-nav:hover{background:var(--navy);color:white}.eyebrow{color:#6150a1;letter-spacing:1.5px}.btn,.cta{background:var(--navy);color:white;border-radius:8px;font-weight:700}.btn:hover,.cta:hover{background:#504c91;color:white}footer{background:#26275a;color:#f0eef8}a:focus-visible,button:focus-visible{outline:3px solid #9576cf;outline-offset:4px}
+@media(max-width:800px){.brand-logo{width:76px;height:76px}.nav-links{gap:12px;font-size:13px}.nav-links .shop-nav{padding:7px 11px}}
+.hero{background:linear-gradient(125deg,#343577,#5b4c8d)}.hero .eyebrow{color:#d6c8f0}.hero .cta,.bottom .cta{background:white;color:#343577}.visit{color:#514399}.status{color:#514399;border-color:#d7d0ef}.transparency{background:#eeedf7}.venture p{color:var(--muted)}.bottom{background:var(--navy)}.venture{border-color:#e1ddeb}</style>
 </head>
 <body>
 <header class="topbar">
   <div class="container nav">
-    <a class="brand" href="index.html#home" aria-label="MediaIntuit Digital home">
-      <span class="brand-icon" aria-hidden="true">M</span><span><span class="brand-name">Media<span>Intuit</span></span><span class="brand-small" style="display:block">Digital</span></span>
-    </a>
+    <a class="brand" href="index.html#home" aria-label="MediaIntuit Digital home"><img class="brand-logo" src="mediaintuit-logo.webp" alt="MediaIntuit Digital" width="94" height="94"></a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="index.html#home">Home</a><a href="index.html#services">Services</a><a href="index.html#portfolio">Portfolio</a><a href="ventures.html" aria-current="page">Ventures</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+      <a href="index.html#home">Home</a><a href="index.html#shop">Digital Products</a><a href="index.html#services">Services</a><a href="index.html#portfolio">Portfolio</a><a href="ventures.html" aria-current="page">Ventures</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a><a class="shop-nav" href="https://mediaintuitdigitalco.etsy.com/" target="_blank" rel="noopener">Etsy Shop ↗</a>
     </nav>
   </div>
 </header>
@@ -80,9 +85,9 @@
   <div class="grid" id="ventures"><article class="venture" data-category="Creative services">
   <div class="meta"><span>Creative services</span><span class="status">Live</span></div>
   <h3>MediaIntuit Digital</h3>
-  <p>Promotional videos, web design, and digital content for businesses.</p>
-  <p class="next">Next: polished video examples, clear pricing, and a consistent lead pipeline.</p>
-  <a class="visit" href="index.html" >Visit project <span aria-hidden="true">↗</span></a>
+  <p>Promotional videos, web design, digital content and a new Etsy shop for creative digital downloads.</p>
+  <p class="next">Next: launch printable collections alongside creative service examples.</p>
+  <a class="visit" href="index.html">Visit project ↗</a><a class="visit" href="https://mediaintuitdigitalco.etsy.com/" target="_blank" rel="noopener">Visit Etsy shop ↗</a>
 </article>
 <article class="venture" data-category="Wellness &amp; media">
   <div class="meta"><span>Wellness &amp; media</span><span class="status">Live</span></div>
@@ -221,7 +226,7 @@
   <p class="transparency">MediaIntuit also maintains a broader internal inventory covering earlier names, shared capabilities, books, client opportunities, and private projects. Those are not all independent operating businesses, so they are not presented as such here.</p>
   <div class="bottom"><div class="eyebrow">Let's Work Together</div><h2>Have a project in mind?</h2><p>MediaIntuit Digital can help with promotional video concepts, website projects, branding and creative content.</p><a class="cta" href="index.html#contact">Start Your Project</a></div>
 </div></main>
-<footer>© <span id="year"></span> MediaIntuit Digital. Creative Media &amp; Digital Marketing.</footer>
+<footer>© <span id="year"></span> MediaIntuit Digital. Creative Media &amp; Digital Products.</footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const filters=document.querySelectorAll('.filter');
